@@ -7,3 +7,11 @@
 6. [Modifiers](https://github.com/piLinux/HowtoCode/blob/master/CSharp/1.Intro/Modifier.cs)
 7. [`param` modifiers](https://github.com/piLinux/HowtoCode/blob/master/CSharp/1.Intro/ParamModifiers.cs)
 ***
+
+# Class
+1. [Intro](https://github.com/piLinux/HowtoCode/blob/master/CSharp/2.Classes/Intro.cs)
+2. [Method overloading](https://github.com/piLinux/HowtoCode/blob/master/CSharp/2.Classes/MethodOverloading.cs)
+3. [Static members](https://github.com/piLinux/HowtoCode/blob/master/CSharp/2.Classes/Static.cs)
+4. [Inheritance](https://github.com/piLinux/HowtoCode/blob/master/CSharp/2.Classes/Inheritance.cs)
+5. ['override' & 'new' modifiers](https://github.com/piLinux/HowtoCode/blob/master/CSharp/2.Classes/OverrideNew.cs)
+6. [Constructor](https://github.com/piLinux/HowtoCode/blob/master/CSharp/2.Classes/Constructor.cs)
